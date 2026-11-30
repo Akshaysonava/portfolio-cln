@@ -5,6 +5,7 @@
 
 const preLoader = document.querySelector("[data-preloader]");
 
+
 window.addEventListener("DOMContentLoaded",  ()  => { 
     preLoader.classList.add("loaded");
     document.body.classList.add("loaded");
@@ -53,6 +54,7 @@ const tiltElements =  document.querySelectorAll("[data-tilt]");
 const initTilt = function (event)  {
 
     //get tilt element cemnter position 
+    // offsetWidth and offsetHeight are used to get the width and height of the element, respectively. Dividing these values by 2 gives the center coordinates of the element.
     const centerX = this.offsetWidth / 2;
     const centerY = this.offsetHeight / 2;
 
@@ -110,6 +112,7 @@ window.addEventListener("mousemove" , (event) => {
     const posY = event.clientY;
 
     // cursor Dot Position 
+    // here posX and posY are the coordinates of the mouse pointer on the screen, which are used to position the cursor element accordingly.
     cursor[0].style.left = `${posX}px`
     cursor[0].style.top = `${posY}px`
 
